@@ -1,1 +1,3 @@
 - Mur de fumée
+- Mort de rire
+- Odeur de la mort
